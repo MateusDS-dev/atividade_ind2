@@ -161,7 +161,7 @@ python3 mensageria/resumo_experimento2.py
 
 ## Vídeo de demonstração
 
-- Link do vídeo (até 3 min): https://www.youtube.com/watch?v=3hbyU4AECXg
+- Link do vídeo (até 3 min): https://youtu.be/lJxdY6wdp_M?si=24DTpMh_JFeokkGy
 
 
 ---
