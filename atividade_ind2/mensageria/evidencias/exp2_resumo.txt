@@ -1,0 +1,33 @@
+=== RESUMO DO EXPERIMENTO 2 (2 CONSUMIDORES) ===
+Total de mensagens válidas processadas: 20
+Total de falhas registradas (inválida): 6
+
+--- Divisão de carga por consumidor ---
+  exp2_consumidor1.txt (PID=7288): 10 mensagens -> ['R-002', 'R-006', 'R-007', 'R-008', 'R-010', 'R-011', 'R-014', 'R-016', 'R-018', 'R-020']
+  exp2_consumidor2.txt (PID=7298): 10 mensagens -> ['R-001', 'R-003', 'R-004', 'R-005', 'R-009', 'R-012', 'R-013', 'R-015', 'R-017', 'R-019']
+
+--- Ordem cronológica de processamento ---
+  01. [2026-12-01 14:13:49.242] exp2_consumidor2.txt (PID=7298) -> R-001
+  02. [2026-12-01 14:13:49.246] exp2_consumidor1.txt (PID=7288) -> R-002
+  03. [2026-12-01 14:13:49.261] exp2_consumidor2.txt (PID=7298) -> R-003
+  04. [2026-12-01 14:13:49.265] exp2_consumidor1.txt (PID=7288) -> R-006
+  05. [2026-12-01 14:13:49.265] exp2_consumidor2.txt (PID=7298) -> R-004
+  06. [2026-12-01 14:13:49.286] exp2_consumidor2.txt (PID=7298) -> R-005
+  07. [2026-12-01 14:13:49.290] exp2_consumidor1.txt (PID=7288) -> R-007
+  08. [2026-12-01 14:13:49.294] exp2_consumidor1.txt (PID=7288) -> R-008
+  09. [2026-12-01 14:13:49.294] exp2_consumidor2.txt (PID=7298) -> R-009
+  10. [2026-12-01 14:13:49.301] exp2_consumidor1.txt (PID=7288) -> R-010
+  11. [2026-12-01 14:13:49.304] exp2_consumidor2.txt (PID=7298) -> R-012
+  12. [2026-12-01 14:13:49.305] exp2_consumidor1.txt (PID=7288) -> R-011
+  13. [2026-12-01 14:13:49.311] exp2_consumidor2.txt (PID=7298) -> R-013
+  14. [2026-12-01 14:13:49.320] exp2_consumidor1.txt (PID=7288) -> R-014
+  15. [2026-12-01 14:13:49.323] exp2_consumidor2.txt (PID=7298) -> R-015
+  16. [2026-12-01 14:13:49.326] exp2_consumidor1.txt (PID=7288) -> R-016
+  17. [2026-12-01 14:13:49.330] exp2_consumidor2.txt (PID=7298) -> R-017
+  18. [2026-12-01 14:13:49.334] exp2_consumidor1.txt (PID=7288) -> R-018
+  19. [2026-12-01 14:13:49.337] exp2_consumidor2.txt (PID=7298) -> R-019
+  20. [2026-12-01 14:13:49.341] exp2_consumidor1.txt (PID=7288) -> R-020
+
+Ordem esperada (R-001..R-020): ['R-001', 'R-002', 'R-003', 'R-004', 'R-005', 'R-006', 'R-007', 'R-008', 'R-009', 'R-010', 'R-011', 'R-012', 'R-013', 'R-014', 'R-015', 'R-016', 'R-017', 'R-018', 'R-019', 'R-020']
+Ordem observada:               ['R-001', 'R-002', 'R-003', 'R-006', 'R-004', 'R-005', 'R-007', 'R-008', 'R-009', 'R-010', 'R-012', 'R-011', 'R-013', 'R-014', 'R-015', 'R-016', 'R-017', 'R-018', 'R-019', 'R-020']
+Ordem estrita mantida? NÃO

@@ -1,0 +1,7 @@
+{
+    "QueueUrls": [
+        "http://localhost:9324/000000000000/guias-dlq",
+        "http://localhost:9324/000000000000/guias-com-dlq",
+        "http://localhost:9324/000000000000/guias"
+    ]
+}

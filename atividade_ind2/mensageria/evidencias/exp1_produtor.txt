@@ -1,0 +1,22 @@
+[2026-12-01 14:10:59.933] Enviada requisicaoId=R-001 | payload={'requisicaoId': 'R-001', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.936] Enviada requisicaoId=R-002 | payload={'requisicaoId': 'R-002', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.940] Enviada requisicaoId=R-003 | payload={'requisicaoId': 'R-003', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.944] Enviada requisicaoId=R-004 | payload={'requisicaoId': 'R-004', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.948] Enviada requisicaoId=R-005 | payload={'requisicaoId': 'R-005', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.951] Enviada requisicaoId=R-006 | payload={'requisicaoId': 'R-006', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.955] Enviada requisicaoId=R-007 | payload={'requisicaoId': 'R-007', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.958] Enviada requisicaoId=R-008 | payload={'requisicaoId': 'R-008', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.962] Enviada requisicaoId=R-009 | payload={'requisicaoId': 'R-009', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.965] Enviada requisicaoId=R-010 | payload={'requisicaoId': 'R-010', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.968] Enviada requisicaoId=R-011 | payload={'requisicaoId': 'R-011', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.971] Enviada requisicaoId=R-012 | payload={'requisicaoId': 'R-012', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.982] Enviada requisicaoId=R-013 | payload={'requisicaoId': 'R-013', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.985] Enviada requisicaoId=R-014 | payload={'requisicaoId': 'R-014', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.989] Enviada requisicaoId=R-015 | payload={'requisicaoId': 'R-015', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.992] Enviada requisicaoId=R-016 | payload={'requisicaoId': 'R-016', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.995] Enviada requisicaoId=R-017 | payload={'requisicaoId': 'R-017', 'hospital': 'H-Recife'}
+[2026-12-01 14:10:59.999] Enviada requisicaoId=R-018 | payload={'requisicaoId': 'R-018', 'hospital': 'H-Recife'}
+[2026-12-01 14:11:00.002] Enviada requisicaoId=R-019 | payload={'requisicaoId': 'R-019', 'hospital': 'H-Recife'}
+[2026-12-01 14:11:00.006] Enviada requisicaoId=R-020 | payload={'requisicaoId': 'R-020', 'hospital': 'H-Recife'}
+[2026-12-01 14:11:00.009] Enviada requisicaoId=SEM_ID (inválida) | payload={'hospital': 'H-Recife'}
+21 mensagens enviadas

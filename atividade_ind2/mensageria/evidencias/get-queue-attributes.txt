@@ -1,0 +1,13 @@
+{
+    "Attributes": {
+        "ApproximateNumberOfMessagesDelayed": "0",
+        "VisibilityTimeout": "15",
+        "ApproximateNumberOfMessagesNotVisible": "0",
+        "LastModifiedTimestamp": "1796144230",
+        "QueueArn": "arn:aws:sqs:elasticmq:000000000000:guias",
+        "CreatedTimestamp": "1796144230",
+        "ApproximateNumberOfMessages": "0",
+        "ReceiveMessageWaitTimeSeconds": "0",
+        "DelaySeconds": "0"
+    }
+}

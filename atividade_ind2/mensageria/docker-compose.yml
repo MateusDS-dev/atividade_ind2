@@ -1,0 +1,6 @@
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native:latest
+    container_name: elasticmq-rotavital
+    ports:
+      - "9324:9324"

@@ -1,0 +1,13 @@
+[2026-12-01 14:13:08.777] [PID=7288] Consumidor iniciado na fila 'guias' (http://localhost:9324/000000000000/guias)
+[2026-12-01 14:13:49.246] [PID=7288] requisicaoId=R-002 -> guia G-R-002 | hospital=H-Recife
+[2026-12-01 14:13:49.265] [PID=7288] requisicaoId=R-006 -> guia G-R-006 | hospital=H-Recife
+[2026-12-01 14:13:49.290] [PID=7288] requisicaoId=R-007 -> guia G-R-007 | hospital=H-Recife
+[2026-12-01 14:13:49.294] [PID=7288] requisicaoId=R-008 -> guia G-R-008 | hospital=H-Recife
+[2026-12-01 14:13:49.301] [PID=7288] requisicaoId=R-010 -> guia G-R-010 | hospital=H-Recife
+[2026-12-01 14:13:49.305] [PID=7288] requisicaoId=R-011 -> guia G-R-011 | hospital=H-Recife
+[2026-12-01 14:13:49.320] [PID=7288] requisicaoId=R-014 -> guia G-R-014 | hospital=H-Recife
+[2026-12-01 14:13:49.326] [PID=7288] requisicaoId=R-016 -> guia G-R-016 | hospital=H-Recife
+[2026-12-01 14:13:49.334] [PID=7288] requisicaoId=R-018 -> guia G-R-018 | hospital=H-Recife
+[2026-12-01 14:13:49.341] [PID=7288] requisicaoId=R-020 -> guia G-R-020 | hospital=H-Recife
+[2026-12-01 14:14:19.390] [PID=7288] requisicaoId=SEM_ID falhou; volta para a fila: mensagem sem requisicaoId | atributos={'ApproximateReceiveCount': '3'}
+[2026-12-01 14:14:49.430] [PID=7288] requisicaoId=SEM_ID falhou; volta para a fila: mensagem sem requisicaoId | atributos={'ApproximateReceiveCount': '5'}

@@ -1,0 +1,6 @@
+[2026-12-01 14:16:16.877] [PID=7356] Consumidor IDEMPOTENTE iniciado na fila 'guias'
+[2026-12-01 14:16:23.969] [PID=7356] requisicaoId=R-101 -> guia G-R-101 | hospital=H-Recife
+[2026-12-01 14:16:23.983] [PID=7356] requisicaoId=R-102 -> guia G-R-102 | hospital=H-Recife
+[2026-12-01 14:16:23.987] [PID=7356] requisicaoId=R-101 DUPLICATA IGNORADA (já processada) -> removendo da fila
+[2026-12-01 14:16:23.994] [PID=7356] requisicaoId=R-102 DUPLICATA IGNORADA (já processada) -> removendo da fila
+[2026-12-01 14:16:24.025] [PID=7356] requisicaoId=R-101 DUPLICATA IGNORADA (já processada) -> removendo da fila

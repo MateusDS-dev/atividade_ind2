@@ -1,0 +1,6 @@
+[2026-12-01 14:16:23.968] Enviado: {'requisicaoId': 'R-101', 'hospital': 'H-Recife'}
+[2026-12-01 14:16:23.971] Enviado: {'requisicaoId': 'R-102', 'hospital': 'H-Recife'}
+[2026-12-01 14:16:23.975] Enviado: {'requisicaoId': 'R-101', 'hospital': 'H-Recife'}
+[2026-12-01 14:16:23.978] Enviado: {'requisicaoId': 'R-102', 'hospital': 'H-Recife'}
+[2026-12-01 14:16:23.981] Enviado: {'requisicaoId': 'R-101', 'hospital': 'H-Recife'}
+5 mensagens enviadas (com duplicatas propositais).

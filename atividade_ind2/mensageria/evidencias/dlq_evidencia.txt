@@ -1,0 +1,9 @@
+[2026-12-01 14:16:02.591] Fila principal: http://localhost:9324/000000000000/guias-com-dlq
+[2026-12-01 14:16:02.592] DLQ:            http://localhost:9324/000000000000/guias-dlq (ARN=arn:aws:sqs:elasticmq:000000000000:guias-dlq)
+[2026-12-01 14:16:02.592] RedrivePolicy:  {"deadLetterTargetArn": "arn:aws:sqs:elasticmq:000000000000:guias-dlq", "maxReceiveCount": 3}
+[2026-12-01 14:16:02.606] Enviadas 1 mensagem válida e 1 inválida.
+[2026-12-01 14:16:02.611] [Principal] requisicaoId=R-DLQ-01 -> guia G-R-DLQ-01 (recebimento=1)
+[2026-12-01 14:16:02.615] [Principal] requisicaoId=SEM_ID falhou; volta para a fila: mensagem sem requisicaoId | ApproximateReceiveCount=1
+[2026-12-01 14:16:17.634] [Principal] requisicaoId=SEM_ID falhou; volta para a fila: mensagem sem requisicaoId | ApproximateReceiveCount=2
+[2026-12-01 14:16:32.653] [Principal] requisicaoId=SEM_ID falhou; volta para a fila: mensagem sem requisicaoId | ApproximateReceiveCount=3
+[2026-12-01 14:16:50.778] [DLQ 'guias-dlq'] Mensagem recebida na DLQ! Body={"hospital": "H-Recife"} | Attributes={'ApproximateReceiveCount': '4'}
